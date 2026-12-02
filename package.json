@@ -10,7 +10,7 @@
     "test": "jest",
     "coverage": "jest --coverage",
     "ci": "start-test :8080 test",
-    "deploy": "gh-pages -d dist"
+    "deploy": "cd dist && git init && git add . && git commit -m \"Deploy\" && git branch -M gh-pages && git push -f https://github.com/moregotz/ahj-media.git gh-pages && cd .."
   },
   "engines": {
     "node": ">=16.0.0 <19.0.0"

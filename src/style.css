@@ -187,7 +187,7 @@ body {
     flex: 1;
     border: none;
     outline: none;
-    background: transparent;
+    background: #fff;
     font-size: 15px;
     padding: 8px;
 }
@@ -225,6 +225,113 @@ body {
 .send-btn:hover {
     color: rgb(104, 181, 228);
     border-color: rgb(104, 181, 228);
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal__content {
+    background: #fff;
+    padding: 24px;
+    border-radius: 14px;
+    width: 90%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.modal__content h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #2b2b2b;
+}
+
+.modal__content input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.modal__actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.modal__actions button {
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#geo-modal-save {
+    background: rgb(74, 133, 170);
+    color: #fff;
+}
+
+#geo-modal-cancel {
+    background: #f5f5f5;
+    color: #333;
+}
+
+.recording-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 10px 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    animation: pulse-border 1.5s infinite;
+}
+
+@keyframes pulse-border {
+    0% {
+        box-shadow: 0 0 0 0 rgba(96, 158, 202, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 10px rgba(96, 158, 202, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(96, 158, 202, 0);
+    }
+}
+
+.recording-controls .timer {
+    font-family: Tahoma, sans-serif;
+    font-size: 18px;
+    color: #4f72a7;
+    font-weight: bold;
+    min-width: 50px;
+    text-align: center;
+}
+
+.btn-ok {
+    background: rgb(122, 175, 231);
+    border-color: #40468b;
+    color: #fff;
+}
+
+.btn-cancel {
+    background: #70708a92;
+    border-color: #e74a4a;
+    color: #fff;
 }
 
 .hidden {
